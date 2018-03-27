@@ -1,7 +1,7 @@
 ## Registers
 Relates to administrative function of management.
 For example;
-* listing owned / managed equipment
+* Listing owned / managed equipment
 
 
 ## Records
